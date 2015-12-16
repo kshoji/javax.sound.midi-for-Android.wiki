@@ -17,8 +17,10 @@ repositories {
 }
 
 dependencies {
-    compile 'jp.kshoji:javax-sound-midi:0.0.1:@aar'
-    compile 'jp.kshoji:ble-midi:0.0.5:@aar'
+    // check the latest release version with https://github.com/kshoji/javax.sound.midi-for-Android/releases/latest
+    compile 'jp.kshoji:javax-sound-midi:0.0.3:@aar'
+    // check the latest release version with https://github.com/kshoji/BLE-MIDI-for-Android/releases/latest
+    compile 'jp.kshoji:ble-midi:0.0.9:@aar'
 }
 ```
 
